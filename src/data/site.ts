@@ -113,3 +113,13 @@ export function trainingInquiryLink() {
   );
   return `mailto:${site.contact.email}?subject=${subject}&body=${body}`;
 }
+
+
+// 短期・長期研修を合わせた概算。登壇日数は主講師・補佐講師を含む。
+export const trainingRecord = [
+  {year: 2023, participants: 70, days: 60},
+  {year: 2024, participants: 80, days: 70},
+  {year: 2025, participants: 100, days: 90},
+  {year: 2026, participants: 150, days: 100},
+];
+export const largestClass = 70;
